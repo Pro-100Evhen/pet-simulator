@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Віртуальний вихованець</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="rooms-grid">
+            <div class="room kitchen" data-room="kitchen">
+                <div class="room-walls">
+                    <div class="wall-top"></div>
+                    <div class="wall-left"></div>
+                    <div class="wall-right"></div>
+                    <div class="door"></div>
+                </div>
+                <div class="room-content">
+                    <div class="room-icon">🍳</div>
+                    <div class="room-name">Кухня</div>
+                </div>
+            </div>
+            <div class="room bedroom" data-room="bedroom">
+                <div class="room-walls">
+                    <div class="wall-top"></div>
+                    <div class="wall-left"></div>
+                    <div class="wall-right"></div>
+                    <div class="door"></div>
+                </div>
+                <div class="room-content">
+                    <div class="room-icon">🛏️</div>
+                    <div class="room-name">Спальня</div>
+                </div>
+            </div>
+            <div class="room yard" data-room="yard">
+                <div class="room-walls">
+                    <div class="wall-top"></div>
+                    <div class="wall-left"></div>
+                    <div class="wall-right"></div>
+                    <div class="door"></div>
+                </div>
+                <div class="room-content">
+                    <div class="room-icon">🌳</div>
+                    <div class="room-name">Подвір'я</div>
+                </div>
+            </div>
+            <div class="room bathroom" data-room="bathroom">
+                <div class="room-walls">
+                    <div class="wall-top"></div>
+                    <div class="wall-left"></div>
+                    <div class="wall-right"></div>
+                    <div class="door"></div>
+                </div>
+                <div class="room-content">
+                    <div class="room-icon">🚿</div>
+                    <div class="room-name">Ванна</div>
+                </div>
+            </div>
+            <div class="room living-room" data-room="living-room">
+                <div class="room-walls">
+                    <div class="wall-top"></div>
+                    <div class="wall-left"></div>
+                    <div class="wall-right"></div>
+                    <div class="door"></div>
+                </div>
+                <div class="room-content">
+                    <div class="room-icon">🛋️</div>
+                    <div class="room-name">Вітальня</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Песик -->
+        <div class="pet" id="pet">
+            <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Песик" class="pet-image">
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat">
+                <div class="stat-label">
+                    <span class="stat-icon">😊</span>
+                    <span>Щастя</span>
+                </div>
+                <div class="stat-bar-container">
+                    <div class="stat-bar happiness-bar" id="happiness-bar" style="width: 50%;">
+                        <span class="stat-value">50%</span>
+                    </div>
+                </div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">
+                    <span class="stat-icon">😴</span>
+                    <span>Втома</span>
+                </div>
+                <div class="stat-bar-container">
+                    <div class="stat-bar tiredness-bar" id="tiredness-bar" style="width: 30%;">
+                        <span class="stat-value">30%</span>
+                    </div>
+                </div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">
+                    <span class="stat-icon">🍎</span>
+                    <span>Їжа</span>
+                </div>
+                <div class="stat-bar-container">
+                    <div class="stat-bar hunger-bar" id="hunger-bar" style="width: 60%;">
+                        <span class="stat-value">60%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="notification" id="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
